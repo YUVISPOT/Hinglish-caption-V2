@@ -1,0 +1,10 @@
+{
+  "name": "Hinglish Captions",
+  "description": "An AI-powered generator and editor to transcribe, translate, and style captions in Hinglish for videos and social media.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
